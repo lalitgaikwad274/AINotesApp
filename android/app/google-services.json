@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987695537296",
+    "project_id": "mldemo-9804b",
+    "storage_bucket": "mldemo-9804b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987695537296:android:e4d5ed1e8c9d61bbcb8c15",
+        "android_client_info": {
+          "package_name": "com.ainotesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVt3_WtMPqVep_v0U9WB7kJS6mR5gubj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
